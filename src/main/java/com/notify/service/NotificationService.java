@@ -1,6 +1,9 @@
-package com.notify;
+package com.notify.service;
 
 import java.util.List;
+
+import com.notify.entity.Notification;
+import com.notify.repository.NotificationRepository;
 import com.notify.channel.NotificationChannel;
 import org.springframework.stereotype.Service;
 

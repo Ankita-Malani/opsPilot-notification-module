@@ -1,5 +1,7 @@
-package com.notify;
+package com.notify.controller;
 
+import com.notify.entity.Notification;
+import com.notify.service.NotificationService;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

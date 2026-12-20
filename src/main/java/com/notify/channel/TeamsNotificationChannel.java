@@ -2,7 +2,7 @@ package com.notify.channel;
 
 import java.util.List;
 import java.util.Map;
-import com.notify.Notification;
+import com.notify.entity.Notification;
 import com.notify.config.NotificationProperties;
 import org.springframework.http.MediaType;
 import org.springframework.stereotype.Component;

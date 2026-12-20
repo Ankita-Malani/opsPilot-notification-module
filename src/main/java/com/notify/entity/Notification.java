@@ -1,4 +1,4 @@
-package com.notify;
+package com.notify.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

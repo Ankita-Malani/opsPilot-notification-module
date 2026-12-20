@@ -1,6 +1,6 @@
 package com.notify.channel;
 
-import com.notify.Notification;
+import com.notify.entity.Notification;
 import com.notify.config.NotificationProperties;
 import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;
