@@ -1,28 +1,29 @@
 package com.notify.config;
 
-import java.util.List;
 import java.util.Map;
-
-import ch.qos.logback.core.util.StringCollectionUtil;
-import lombok.Data;
 import lombok.Getter;
+import lombok.Setter;
+import org.apache.commons.lang3.StringUtils;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
-@Data
+@Getter
+@Setter
 @ConfigurationProperties(prefix = "notifications")
 public class NotificationProperties {
-    private Teams teams = new Teams();
-    private Email email = new Email();
 
-    @Data
-    public static class Teams {
-        private String webhookUrl = "";
-        private Map<String, Object> card = Map.of();
+  private Teams teams = new Teams();
+  private Email email = new Email();
 
-    }
+  @Getter
+  @Setter
+  public static class Teams {
+    private String webhookUrl = StringUtils.EMPTY;
+    private Map<String, Object> card = Map.of();
+  }
 
-    @Data
-    public static class Email {
-        private String from = "";
-    }
+  @Getter
+  @Setter
+  public static class Email {
+    private String from = StringUtils.EMPTY;
+  }
 }

@@ -1,8 +1,5 @@
 # Opspilot Notification  Module (Java 25 / Spring Boot)
-
 A small REST API that persists a notification using JPA/H2 and delivers it through independently implemented channels: Microsoft Teams incoming webhook and SMTP email. Channel implementations satisfy `NotificationChannel`, so additional destinations can be added without changing the service.
-
-## Requirements
 
 - JDK 25
 - Maven 3.9+
