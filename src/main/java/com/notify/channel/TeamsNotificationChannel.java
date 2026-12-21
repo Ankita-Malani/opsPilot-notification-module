@@ -4,16 +4,17 @@ import java.util.List;
 import java.util.Map;
 import com.notify.entity.Notification;
 import com.notify.config.NotificationProperties;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.MediaType;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
 
+@RequiredArgsConstructor
 @Component
 public class TeamsNotificationChannel implements NotificationChannel {
     private final RestClient restClient = RestClient.create();
     private final NotificationProperties properties;
 
-    public TeamsNotificationChannel(NotificationProperties properties) { this.properties = properties; }
     @Override public String name() { return "teams"; }
 
     @Override

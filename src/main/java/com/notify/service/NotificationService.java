@@ -5,15 +5,15 @@ import java.util.List;
 import com.notify.entity.Notification;
 import com.notify.repository.NotificationRepository;
 import com.notify.channel.NotificationChannel;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
+@RequiredArgsConstructor
 @Service
 public class NotificationService {
     private final NotificationRepository repository;
     private final List<NotificationChannel> channels;
-    public NotificationService(NotificationRepository repository, List<NotificationChannel> channels) {
-        this.repository = repository; this.channels = channels;
-    }
+
     public Notification send(String email, String subject, String message) {
         var notification = repository.save(new Notification(email, subject, message));
         try {
